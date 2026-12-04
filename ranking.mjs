@@ -7,6 +7,7 @@ const CYKL_GODZIN = 20;
 const LIMIT = 45;
 const WAZNOSC = 4 * 24 * 3600 * 1000;
 const TOP = 10;
+const WAGA_SZACUNKU = 5;
 
 const czekaj = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -129,7 +130,7 @@ async function main() {
   for (const [nick, u] of Object.entries(stan.uzytkownicy)) if (teraz - u.widziany > WAZNOSC) delete stan.uzytkownicy[nick];
 
   const top = Object.values(stan.uzytkownicy)
-    .sort((a, b) => b.szacunek - a.szacunek || b.gb - a.gb || b.posty - a.posty)
+    .sort((a, b) => (b.gb + WAGA_SZACUNKU * b.szacunek) - (a.gb + WAGA_SZACUNKU * a.szacunek) || b.szacunek - a.szacunek || b.posty - a.posty)
     .slice(0, TOP)
     .map(({ nick, szacunek, gb, av }) => ({ nick, szacunek, gb, av }));
 

@@ -2,7 +2,8 @@ import { readFile, writeFile } from 'node:fs/promises';
 
 const FORUM = 'https://lostmedia.forumpolish.com';
 const NA_STRONE = 25;
-const ROTACJA = 12;
+const ROTACJA_MIN = 12;
+const CYKL_GODZIN = 20;
 const LIMIT = 45;
 const WAZNOSC = 4 * 24 * 3600 * 1000;
 const TOP = 10;
@@ -101,21 +102,28 @@ async function main() {
     else if (!stary || stary.ost !== t.ost) doPobrania.add(t.ostUrl);
   }
   const wszystkie = [...tematy.values()].flatMap(strony);
+  const rotacja = Math.max(ROTACJA_MIN, Math.ceil(wszystkie.length / CYKL_GODZIN));
   let kursor = (stan.kursor || 0) % wszystkie.length;
-  for (let i = 0; i < ROTACJA && wszystkie.length; i++) {
+  for (let i = 0; i < rotacja && wszystkie.length; i++) {
     doPobrania.add(wszystkie[kursor]);
     kursor = (kursor + 1) % wszystkie.length;
   }
 
-  const lista = [...doPobrania].slice(0, start ? Infinity : LIMIT);
+  const lista = [...doPobrania].slice(0, start ? Infinity : LIMIT + rotacja);
+  const pobrane = new Set();
   for (const s of lista) {
     const html = await pobierz(s);
     if (!html) continue;
+    pobrane.add(s);
     for (const a of autorzy(html)) stan.uzytkownicy[a.nick] = { ...a, widziany: teraz };
   }
 
   const noweTematy = {};
-  for (const t of tematy.values()) noweTematy[t.url] = { ost: t.ost };
+  for (const t of tematy.values()) {
+    const stary = stan.tematy[t.url];
+    const sprawdzony = start || pobrane.has(t.ostUrl) || (stary && stary.ost === t.ost);
+    noweTematy[t.url] = { ost: sprawdzony ? t.ost : (stary ? stary.ost : 0) };
+  }
   stan.tematy = noweTematy;
   stan.kursor = kursor;
   for (const [nick, u] of Object.entries(stan.uzytkownicy)) if (teraz - u.widziany > WAZNOSC) delete stan.uzytkownicy[nick];

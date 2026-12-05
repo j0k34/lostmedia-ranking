@@ -1,11 +1,17 @@
 {
-  "aktualizacja": "2026-12-05T19:21:39.367Z",
+  "aktualizacja": "2026-12-05T20:22:20.323Z",
   "top": [
     {
       "nick": "Meduz_IV",
-      "szacunek": 10,
-      "gb": 29,
+      "szacunek": 12,
+      "gb": 34,
       "av": "https://2img.net/u/4912/51/23/43/avatars/10-15.jpg"
+    },
+    {
+      "nick": "najarana:33",
+      "szacunek": 6,
+      "gb": 58,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/50-57.jpg"
     },
     {
       "nick": "n3l444",
@@ -20,12 +26,6 @@
       "av": "https://2img.net/u/4912/51/23/43/avatars/1-13.jpg"
     },
     {
-      "nick": "najarana:33",
-      "szacunek": 4,
-      "gb": 49,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/50-57.jpg"
-    },
-    {
       "nick": "rzeznik",
       "szacunek": 0,
       "gb": 68,
@@ -38,9 +38,15 @@
       "av": "https://2img.net/u/4912/51/23/43/avatars/197-80.jpg"
     },
     {
+      "nick": "vrobeel",
+      "szacunek": 7,
+      "gb": 22,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/112-84.jpg"
+    },
+    {
       "nick": "Adx",
       "szacunek": 0,
-      "gb": 55,
+      "gb": 56,
       "av": "https://2img.net/u/4912/51/23/43/avatars/878-55.jpg"
     },
     {
@@ -50,16 +56,10 @@
       "av": "https://2img.net/u/4912/51/23/43/avatars/446-31.jpg"
     },
     {
-      "nick": "Botwina",
-      "szacunek": 1,
-      "gb": 44,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/150-3.jpg"
-    },
-    {
-      "nick": "Aris",
-      "szacunek": 1,
-      "gb": 42,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/108-90.jpg"
+      "nick": "l33ches4U",
+      "szacunek": 2,
+      "gb": 39,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/2-91.jpg"
     }
   ]
 }

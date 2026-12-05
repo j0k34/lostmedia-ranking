@@ -8,6 +8,7 @@ const LIMIT = 45;
 const WAZNOSC = 4 * 24 * 3600 * 1000;
 const TOP = 10;
 const WAGA_SZACUNKU = 5;
+const WERSJA = 2;
 
 const czekaj = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -54,7 +55,9 @@ function strony(temat) {
 
 function autorzy(html) {
   const wynik = [];
+  const zbanowane = new Set([...html.matchAll(/id="hidden-title--(\d+)"/g)].map((m) => m[1]));
   for (const post of html.split('class="post post--').slice(1)) {
+    const id = (post.match(/^(\d+)/) || [])[1];
     const nick = post.match(/class="name">[\s\S]*?<strong>([\s\S]*?)<\/strong>/);
     const profil = post.match(/poster-profile">([\s\S]*?)<\/td>/);
     if (!nick || !profil) continue;
@@ -71,7 +74,7 @@ function autorzy(html) {
       const src = (img[0].match(/src="([^"]+)"/) || [])[1];
       if (src && /max-width/.test(img[0])) { av = src; break; }
     }
-    wynik.push({ nick: n, szacunek, gb: pole('GB pamięci') || 0, posty: pole('Posts') || pole('Posty') || 0, av });
+    wynik.push({ nick: n, szacunek, gb: pole('GB pamięci') || 0, posty: pole('Posts') || pole('Posty') || 0, av, ban: zbanowane.has(id) });
   }
   return wynik;
 }
@@ -79,6 +82,10 @@ function autorzy(html) {
 async function main() {
   let stan = { tematy: {}, kursor: 0, uzytkownicy: {} };
   try { stan = JSON.parse(await readFile('stan.json', 'utf8')); } catch (e) {}
+  if (stan.wersja !== WERSJA) {
+    stan.tematy = {};
+    stan.wersja = WERSJA;
+  }
   const teraz = Date.now();
   const start = stan.tematy && Object.keys(stan.tematy).length === 0;
 
@@ -130,6 +137,7 @@ async function main() {
   for (const [nick, u] of Object.entries(stan.uzytkownicy)) if (teraz - u.widziany > WAZNOSC) delete stan.uzytkownicy[nick];
 
   const top = Object.values(stan.uzytkownicy)
+    .filter((u) => !u.ban)
     .sort((a, b) => (b.gb + WAGA_SZACUNKU * b.szacunek) - (a.gb + WAGA_SZACUNKU * a.szacunek) || b.szacunek - a.szacunek || b.posty - a.posty)
     .slice(0, TOP)
     .map(({ nick, szacunek, gb, av }) => ({ nick, szacunek, gb, av }));

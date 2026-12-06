@@ -1,23 +1,29 @@
 {
-  "aktualizacja": "2026-12-06T19:21:49.295Z",
+  "aktualizacja": "2026-12-06T20:22:03.403Z",
   "top": [
     {
       "nick": "Admin",
-      "szacunek": 30,
-      "gb": 62,
+      "szacunek": 33,
+      "gb": 66,
       "av": "https://2img.net/u/4912/51/23/43/avatars/1-13.jpg"
     },
     {
       "nick": "r0th;p",
       "szacunek": 15,
-      "gb": 81,
+      "gb": 88,
       "av": "https://2img.net/u/4912/51/23/43/avatars/226-91.jpg"
     },
     {
       "nick": "najarana:33",
-      "szacunek": 12,
-      "gb": 83,
+      "szacunek": 13,
+      "gb": 87,
       "av": "https://2img.net/u/4912/51/23/43/avatars/50-57.jpg"
+    },
+    {
+      "nick": "Meduz_IV",
+      "szacunek": 15,
+      "gb": 41,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/10-15.jpg"
     },
     {
       "nick": "m4tiox",
@@ -26,40 +32,34 @@
       "av": "https://2img.net/u/4912/51/23/43/avatars/247-72.jpg"
     },
     {
-      "nick": "Meduz_IV",
-      "szacunek": 14,
-      "gb": 37,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/10-15.jpg"
-    },
-    {
       "nick": "Natchoo",
-      "szacunek": 10,
-      "gb": 52,
+      "szacunek": 11,
+      "gb": 53,
       "av": "https://2img.net/u/4912/51/23/43/avatars/870-24.jpg"
     },
     {
       "nick": "vrobeel",
-      "szacunek": 13,
-      "gb": 36,
+      "szacunek": 14,
+      "gb": 37,
       "av": "https://2img.net/u/4912/51/23/43/avatars/112-84.jpg"
     },
     {
       "nick": "almssiek",
       "szacunek": 12,
-      "gb": 38,
+      "gb": 39,
       "av": "https://2img.net/u/4912/51/23/43/avatars/24-49.jpg"
+    },
+    {
+      "nick": "przed._.chvilom",
+      "szacunek": 9,
+      "gb": 53,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/1105-11.jpg"
     },
     {
       "nick": "Moliv_7",
       "szacunek": 8,
-      "gb": 53,
+      "gb": 58,
       "av": "https://2img.net/u/4912/51/23/43/avatars/678-63.jpg"
-    },
-    {
-      "nick": "Oktawa",
-      "szacunek": 8,
-      "gb": 51,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/898-94.jpg"
     }
   ]
 }

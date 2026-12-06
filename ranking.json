@@ -1,6 +1,12 @@
 {
-  "aktualizacja": "2026-12-06T12:26:22.324Z",
+  "aktualizacja": "2026-12-06T13:22:09.790Z",
   "top": [
+    {
+      "nick": "r0th;p",
+      "szacunek": 13,
+      "gb": 75,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/226-91.jpg"
+    },
     {
       "nick": "najarana:33",
       "szacunek": 12,
@@ -8,15 +14,9 @@
       "av": "https://2img.net/u/4912/51/23/43/avatars/50-57.jpg"
     },
     {
-      "nick": "r0th;p",
-      "szacunek": 13,
-      "gb": 69,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/226-91.jpg"
-    },
-    {
       "nick": "Admin",
-      "szacunek": 14,
-      "gb": 41,
+      "szacunek": 16,
+      "gb": 43,
       "av": "https://2img.net/u/4912/51/23/43/avatars/1-13.jpg"
     },
     {
@@ -38,28 +38,28 @@
       "av": "https://2img.net/u/4912/51/23/43/avatars/197-80.jpg"
     },
     {
-      "nick": "n3l444",
-      "szacunek": 0,
-      "gb": 74,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/194-54.jpg"
+      "nick": "Oktawa",
+      "szacunek": 7,
+      "gb": 45,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/898-94.jpg"
     },
     {
-      "nick": "vrobeel",
-      "szacunek": 9,
-      "gb": 28,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/112-84.jpg"
-    },
-    {
-      "nick": "matisieku",
-      "szacunek": 8,
-      "gb": 32,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/1148-20.png"
+      "nick": "Ayagamii_",
+      "szacunek": 1,
+      "gb": 72,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/1087-10.jpg"
     },
     {
       "nick": "Moliv_7",
       "szacunek": 7,
-      "gb": 36,
+      "gb": 41,
       "av": "https://2img.net/u/4912/51/23/43/avatars/678-57.jpg"
+    },
+    {
+      "nick": "matisieku",
+      "szacunek": 8,
+      "gb": 34,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/1148-20.png"
     }
   ]
 }

@@ -1,11 +1,23 @@
 {
-  "aktualizacja": "2026-12-05T23:21:43.852Z",
+  "aktualizacja": "2026-12-06T00:44:16.228Z",
   "top": [
     {
+      "nick": "r0th;p",
+      "szacunek": 10,
+      "gb": 60,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/226-91.jpg"
+    },
+    {
       "nick": "Admin",
-      "szacunek": 12,
-      "gb": 39,
+      "szacunek": 13,
+      "gb": 40,
       "av": "https://2img.net/u/4912/51/23/43/avatars/1-13.jpg"
+    },
+    {
+      "nick": "najarana:33",
+      "szacunek": 8,
+      "gb": 65,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/50-57.jpg"
     },
     {
       "nick": "Meduz_IV",
@@ -14,21 +26,9 @@
       "av": "https://2img.net/u/4912/51/23/43/avatars/10-15.jpg"
     },
     {
-      "nick": "najarana:33",
-      "szacunek": 6,
-      "gb": 62,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/50-57.jpg"
-    },
-    {
-      "nick": "r0th;p",
-      "szacunek": 7,
-      "gb": 51,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/226-91.jpg"
-    },
-    {
       "nick": "C0ry_dzikztwittera",
-      "szacunek": 1,
-      "gb": 69,
+      "szacunek": 2,
+      "gb": 73,
       "av": "https://2img.net/u/4912/51/23/43/avatars/197-80.jpg"
     },
     {
@@ -38,28 +38,28 @@
       "av": "https://2img.net/u/4912/51/23/43/avatars/194-54.jpg"
     },
     {
+      "nick": "matisieku",
+      "szacunek": 8,
+      "gb": 32,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/1148-20.png"
+    },
+    {
+      "nick": "Adx",
+      "szacunek": 1,
+      "gb": 67,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/878-55.jpg"
+    },
+    {
       "nick": "rzeznik",
       "szacunek": 0,
       "gb": 68,
       "av": "https://2img.net/u/4912/51/23/43/avatars/111-84.jpg"
     },
     {
-      "nick": "Adx",
-      "szacunek": 1,
-      "gb": 62,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/878-55.jpg"
-    },
-    {
       "nick": "bekon",
       "szacunek": 8,
       "gb": 25,
       "av": "https://2img.net/u/4912/51/23/43/avatars/1125-18.jpg"
-    },
-    {
-      "nick": "vrobeel",
-      "szacunek": 7,
-      "gb": 23,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/112-84.jpg"
     }
   ]
 }

@@ -68,13 +68,14 @@ function autorzy(html) {
       return m ? parseInt(m[1].replace(/\s/g, ''), 10) || 0 : null;
     };
     const szacunek = pole('Szacunek');
+    const ranga = tekst(p.split(/<br\s*\/?>/i)[0]);
     if (!n || szacunek === null) continue;
     let av = '';
     for (const img of p.matchAll(/<img\b[^>]*>/g)) {
       const src = (img[0].match(/src="([^"]+)"/) || [])[1];
       if (src && /max-width/.test(img[0])) { av = src; break; }
     }
-    wynik.push({ nick: n, szacunek, gb: pole('GB pamięci') || 0, posty: pole('Posts') || pole('Posty') || 0, av, ban: zbanowane.has(id) });
+    wynik.push({ nick: n, szacunek, gb: pole('GB pamięci') || 0, posty: pole('Posts') || pole('Posty') || 0, av, ban: zbanowane.has(id), spamer: ranga === 'Spamer' });
   }
   return wynik;
 }
@@ -137,7 +138,7 @@ async function main() {
   for (const [nick, u] of Object.entries(stan.uzytkownicy)) if (teraz - u.widziany > WAZNOSC) delete stan.uzytkownicy[nick];
 
   const top = Object.values(stan.uzytkownicy)
-    .filter((u) => !u.ban)
+    .filter((u) => !u.ban && !u.spamer)
     .sort((a, b) => (b.gb + WAGA_SZACUNKU * b.szacunek) - (a.gb + WAGA_SZACUNKU * a.szacunek) || b.szacunek - a.szacunek || b.posty - a.posty)
     .slice(0, TOP)
     .map(({ nick, szacunek, gb, av }) => ({ nick, szacunek, gb, av }));

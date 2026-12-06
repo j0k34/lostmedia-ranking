@@ -1,16 +1,16 @@
 {
-  "aktualizacja": "2026-12-06T20:22:03.403Z",
+  "aktualizacja": "2026-12-06T21:21:51.993Z",
   "top": [
     {
       "nick": "Admin",
-      "szacunek": 33,
-      "gb": 66,
+      "szacunek": 37,
+      "gb": 70,
       "av": "https://2img.net/u/4912/51/23/43/avatars/1-13.jpg"
     },
     {
       "nick": "r0th;p",
       "szacunek": 15,
-      "gb": 88,
+      "gb": 91,
       "av": "https://2img.net/u/4912/51/23/43/avatars/226-91.jpg"
     },
     {
@@ -26,9 +26,15 @@
       "av": "https://2img.net/u/4912/51/23/43/avatars/10-15.jpg"
     },
     {
+      "nick": "almssiek",
+      "szacunek": 14,
+      "gb": 41,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/24-49.jpg"
+    },
+    {
       "nick": "m4tiox",
       "szacunek": 13,
-      "gb": 43,
+      "gb": 44,
       "av": "https://2img.net/u/4912/51/23/43/avatars/247-72.jpg"
     },
     {
@@ -44,22 +50,16 @@
       "av": "https://2img.net/u/4912/51/23/43/avatars/112-84.jpg"
     },
     {
-      "nick": "almssiek",
-      "szacunek": 12,
-      "gb": 39,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/24-49.jpg"
+      "nick": "Moliv_7",
+      "szacunek": 8,
+      "gb": 59,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/678-63.jpg"
     },
     {
       "nick": "przed._.chvilom",
       "szacunek": 9,
       "gb": 53,
       "av": "https://2img.net/u/4912/51/23/43/avatars/1105-11.jpg"
-    },
-    {
-      "nick": "Moliv_7",
-      "szacunek": 8,
-      "gb": 58,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/678-63.jpg"
     }
   ]
 }

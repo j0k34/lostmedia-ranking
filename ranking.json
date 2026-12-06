@@ -1,11 +1,17 @@
 {
-  "aktualizacja": "2026-12-06T13:22:09.790Z",
+  "aktualizacja": "2026-12-06T14:22:42.176Z",
   "top": [
     {
       "nick": "r0th;p",
-      "szacunek": 13,
-      "gb": 75,
+      "szacunek": 15,
+      "gb": 77,
       "av": "https://2img.net/u/4912/51/23/43/avatars/226-91.jpg"
+    },
+    {
+      "nick": "Admin",
+      "szacunek": 19,
+      "gb": 46,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/1-13.jpg"
     },
     {
       "nick": "najarana:33",
@@ -14,10 +20,10 @@
       "av": "https://2img.net/u/4912/51/23/43/avatars/50-57.jpg"
     },
     {
-      "nick": "Admin",
-      "szacunek": 16,
-      "gb": 43,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/1-13.jpg"
+      "nick": "Adx",
+      "szacunek": 4,
+      "gb": 80,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/878-55.jpg"
     },
     {
       "nick": "Meduz_IV",
@@ -26,10 +32,10 @@
       "av": "https://2img.net/u/4912/51/23/43/avatars/10-15.jpg"
     },
     {
-      "nick": "Adx",
-      "szacunek": 3,
-      "gb": 74,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/878-55.jpg"
+      "nick": "Oktawa",
+      "szacunek": 8,
+      "gb": 50,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/898-94.jpg"
     },
     {
       "nick": "C0ry_dzikztwittera",
@@ -38,28 +44,22 @@
       "av": "https://2img.net/u/4912/51/23/43/avatars/197-80.jpg"
     },
     {
-      "nick": "Oktawa",
+      "nick": "Moliv_7",
       "szacunek": 7,
-      "gb": 45,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/898-94.jpg"
+      "gb": 46,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/678-63.jpg"
+    },
+    {
+      "nick": "Natchoo",
+      "szacunek": 8,
+      "gb": 39,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/870-24.jpg"
     },
     {
       "nick": "Ayagamii_",
       "szacunek": 1,
       "gb": 72,
       "av": "https://2img.net/u/4912/51/23/43/avatars/1087-10.jpg"
-    },
-    {
-      "nick": "Moliv_7",
-      "szacunek": 7,
-      "gb": 41,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/678-57.jpg"
-    },
-    {
-      "nick": "matisieku",
-      "szacunek": 8,
-      "gb": 34,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/1148-20.png"
     }
   ]
 }

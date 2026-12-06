@@ -1,23 +1,23 @@
 {
-  "aktualizacja": "2026-12-06T11:22:11.648Z",
+  "aktualizacja": "2026-12-06T12:26:22.324Z",
   "top": [
     {
       "nick": "najarana:33",
-      "szacunek": 11,
-      "gb": 78,
+      "szacunek": 12,
+      "gb": 79,
       "av": "https://2img.net/u/4912/51/23/43/avatars/50-57.jpg"
+    },
+    {
+      "nick": "r0th;p",
+      "szacunek": 13,
+      "gb": 69,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/226-91.jpg"
     },
     {
       "nick": "Admin",
       "szacunek": 14,
       "gb": 41,
       "av": "https://2img.net/u/4912/51/23/43/avatars/1-13.jpg"
-    },
-    {
-      "nick": "r0th;p",
-      "szacunek": 10,
-      "gb": 60,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/226-91.jpg"
     },
     {
       "nick": "Meduz_IV",
@@ -28,7 +28,7 @@
     {
       "nick": "Adx",
       "szacunek": 3,
-      "gb": 72,
+      "gb": 74,
       "av": "https://2img.net/u/4912/51/23/43/avatars/878-55.jpg"
     },
     {
@@ -56,10 +56,10 @@
       "av": "https://2img.net/u/4912/51/23/43/avatars/1148-20.png"
     },
     {
-      "nick": "rzeznik",
-      "szacunek": 0,
-      "gb": 68,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/111-84.jpg"
+      "nick": "Moliv_7",
+      "szacunek": 7,
+      "gb": 36,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/678-57.jpg"
     }
   ]
 }

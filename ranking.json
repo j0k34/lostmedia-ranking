@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "2026-12-06T14:22:42.176Z",
+  "aktualizacja": "2026-12-06T15:21:54.291Z",
   "top": [
     {
       "nick": "r0th;p",
@@ -21,45 +21,45 @@
     },
     {
       "nick": "Adx",
-      "szacunek": 4,
-      "gb": 80,
+      "szacunek": 5,
+      "gb": 81,
       "av": "https://2img.net/u/4912/51/23/43/avatars/878-55.jpg"
     },
     {
       "nick": "Meduz_IV",
-      "szacunek": 12,
-      "gb": 34,
+      "szacunek": 13,
+      "gb": 35,
       "av": "https://2img.net/u/4912/51/23/43/avatars/10-15.jpg"
+    },
+    {
+      "nick": "m4tiox",
+      "szacunek": 12,
+      "gb": 38,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/247-72.jpg"
+    },
+    {
+      "nick": "almssiek",
+      "szacunek": 12,
+      "gb": 36,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/24-49.jpg"
+    },
+    {
+      "nick": "Natchoo",
+      "szacunek": 9,
+      "gb": 47,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/870-24.jpg"
     },
     {
       "nick": "Oktawa",
       "szacunek": 8,
-      "gb": 50,
+      "gb": 51,
       "av": "https://2img.net/u/4912/51/23/43/avatars/898-94.jpg"
     },
     {
       "nick": "C0ry_dzikztwittera",
-      "szacunek": 2,
-      "gb": 73,
+      "szacunek": 3,
+      "gb": 74,
       "av": "https://2img.net/u/4912/51/23/43/avatars/197-80.jpg"
-    },
-    {
-      "nick": "Moliv_7",
-      "szacunek": 7,
-      "gb": 46,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/678-63.jpg"
-    },
-    {
-      "nick": "Natchoo",
-      "szacunek": 8,
-      "gb": 39,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/870-24.jpg"
-    },
-    {
-      "nick": "Ayagamii_",
-      "szacunek": 1,
-      "gb": 72,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/1087-10.jpg"
     }
   ]
 }

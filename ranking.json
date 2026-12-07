@@ -1,22 +1,22 @@
 {
-  "aktualizacja": "2026-12-07T14:24:02.644Z",
+  "aktualizacja": "2026-12-07T15:23:23.782Z",
   "top": [
     {
       "nick": "Admin",
-      "szacunek": 53,
-      "gb": 105,
+      "szacunek": 55,
+      "gb": 110,
       "av": "https://2img.net/u/4912/51/23/43/avatars/1-13.jpg"
     },
     {
       "nick": "najarana:33",
-      "szacunek": 20,
-      "gb": 106,
+      "szacunek": 22,
+      "gb": 109,
       "av": "https://2img.net/u/4912/51/23/43/avatars/50-57.jpg"
     },
     {
       "nick": "r0th;p",
       "szacunek": 17,
-      "gb": 93,
+      "gb": 97,
       "av": "https://2img.net/u/4912/51/23/43/avatars/226-91.jpg"
     },
     {
@@ -26,16 +26,16 @@
       "av": "https://2img.net/u/4912/51/23/43/avatars/1246-12.jpg"
     },
     {
+      "nick": "przed._.chvilom",
+      "szacunek": 12,
+      "gb": 77,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/1105-11.jpg"
+    },
+    {
       "nick": "vrobeel",
       "szacunek": 18,
       "gb": 44,
       "av": "https://2img.net/u/4912/51/23/43/avatars/112-84.jpg"
-    },
-    {
-      "nick": "przed._.chvilom",
-      "szacunek": 12,
-      "gb": 73,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/1105-11.jpg"
     },
     {
       "nick": "Natchoo",
@@ -46,20 +46,20 @@
     {
       "nick": "almssiek",
       "szacunek": 16,
-      "gb": 49,
+      "gb": 50,
       "av": "https://2img.net/u/4912/51/23/43/avatars/24-49.jpg"
+    },
+    {
+      "nick": "Meduz_IV",
+      "szacunek": 15,
+      "gb": 44,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/10-15.jpg"
     },
     {
       "nick": "Moliv_7",
       "szacunek": 11,
       "gb": 62,
       "av": "https://2img.net/u/4912/51/23/43/avatars/678-63.jpg"
-    },
-    {
-      "nick": "Meduz_IV",
-      "szacunek": 15,
-      "gb": 41,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/10-15.jpg"
     }
   ]
 }

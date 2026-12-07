@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "2026-12-07T07:27:36.970Z",
+  "aktualizacja": "2026-12-07T08:28:52.824Z",
   "top": [
     {
       "nick": "Admin",
@@ -20,6 +20,12 @@
       "av": "https://2img.net/u/4912/51/23/43/avatars/50-57.jpg"
     },
     {
+      "nick": "almssiek",
+      "szacunek": 16,
+      "gb": 47,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/24-49.jpg"
+    },
+    {
       "nick": "vrobeel",
       "szacunek": 16,
       "gb": 42,
@@ -32,10 +38,16 @@
       "av": "https://2img.net/u/4912/51/23/43/avatars/10-15.jpg"
     },
     {
-      "nick": "almssiek",
-      "szacunek": 14,
-      "gb": 41,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/24-49.jpg"
+      "nick": "Wol†Miki",
+      "szacunek": 9,
+      "gb": 70,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/1246-12.jpg"
+    },
+    {
+      "nick": "Natchoo",
+      "szacunek": 12,
+      "gb": 54,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/870-24.jpg"
     },
     {
       "nick": "Moliv_7",
@@ -48,18 +60,6 @@
       "szacunek": 13,
       "gb": 44,
       "av": "https://2img.net/u/4912/51/23/43/avatars/247-72.jpg"
-    },
-    {
-      "nick": "Wol†Miki",
-      "szacunek": 8,
-      "gb": 69,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/1246-12.jpg"
-    },
-    {
-      "nick": "Natchoo",
-      "szacunek": 11,
-      "gb": 53,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/870-24.jpg"
     }
   ]
 }

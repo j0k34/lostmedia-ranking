@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "2026-12-07T06:42:52.609Z",
+  "aktualizacja": "2026-12-07T07:27:36.970Z",
   "top": [
     {
       "nick": "Admin",
@@ -38,6 +38,12 @@
       "av": "https://2img.net/u/4912/51/23/43/avatars/24-49.jpg"
     },
     {
+      "nick": "Moliv_7",
+      "szacunek": 10,
+      "gb": 61,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/678-63.jpg"
+    },
+    {
       "nick": "m4tiox",
       "szacunek": 13,
       "gb": 44,
@@ -54,12 +60,6 @@
       "szacunek": 11,
       "gb": 53,
       "av": "https://2img.net/u/4912/51/23/43/avatars/870-24.jpg"
-    },
-    {
-      "nick": "Moliv_7",
-      "szacunek": 9,
-      "gb": 60,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/678-63.jpg"
     }
   ]
 }

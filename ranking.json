@@ -1,16 +1,16 @@
 {
-  "aktualizacja": "2026-12-08T12:28:28.443Z",
+  "aktualizacja": "2026-12-08T13:23:20.498Z",
   "top": [
     {
       "nick": "Admin",
-      "szacunek": 67,
-      "gb": 125,
+      "szacunek": 69,
+      "gb": 127,
       "av": "https://2img.net/u/4912/51/23/43/avatars/1-13.jpg"
     },
     {
       "nick": "r0th;p",
       "szacunek": 30,
-      "gb": 115,
+      "gb": 116,
       "av": "https://2img.net/u/4912/51/23/43/avatars/226-91.jpg"
     },
     {
@@ -20,16 +20,22 @@
       "av": "https://2img.net/u/4912/51/23/43/avatars/50-57.jpg"
     },
     {
+      "nick": "almssiek",
+      "szacunek": 21,
+      "gb": 60,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/24-49.jpg"
+    },
+    {
       "nick": "Wol†Miki",
       "szacunek": 14,
       "gb": 93,
       "av": "https://2img.net/u/4912/51/23/43/avatars/1246-12.jpg"
     },
     {
-      "nick": "almssiek",
-      "szacunek": 20,
-      "gb": 58,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/24-49.jpg"
+      "nick": "nuclearghost_exe",
+      "szacunek": 15,
+      "gb": 80,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/187-34.jpg"
     },
     {
       "nick": "Meduz_IV",
@@ -44,22 +50,16 @@
       "av": "https://2img.net/u/4912/51/23/43/avatars/112-84.jpg"
     },
     {
+      "nick": "przed._.chvilom",
+      "szacunek": 14,
+      "gb": 83,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/1105-11.jpg"
+    },
+    {
       "nick": "Natchoo",
       "szacunek": 18,
       "gb": 60,
       "av": "https://2img.net/u/4912/51/23/43/avatars/870-24.jpg"
-    },
-    {
-      "nick": "przed._.chvilom",
-      "szacunek": 14,
-      "gb": 80,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/1105-11.jpg"
-    },
-    {
-      "nick": "nuclearghost_exe",
-      "szacunek": 12,
-      "gb": 74,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/187-34.jpg"
     }
   ]
 }

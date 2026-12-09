@@ -1,15 +1,15 @@
 {
-  "aktualizacja": "2026-12-09T19:22:37.051Z",
+  "aktualizacja": "2026-12-09T20:25:13.104Z",
   "top": [
     {
       "nick": "Admin",
-      "szacunek": 74,
-      "gb": 133,
+      "szacunek": 75,
+      "gb": 134,
       "av": "https://2img.net/u/4912/51/23/43/avatars/1-13.jpg"
     },
     {
       "nick": "almssiek",
-      "szacunek": 37,
+      "szacunek": 38,
       "gb": 88,
       "av": "https://2img.net/u/4912/51/23/43/avatars/24-49.jpg"
     },
@@ -27,8 +27,8 @@
     },
     {
       "nick": "Meduz_IV",
-      "szacunek": 28,
-      "gb": 68,
+      "szacunek": 29,
+      "gb": 69,
       "av": "https://2img.net/u/4912/51/23/43/avatars/10-15.jpg"
     },
     {
@@ -38,16 +38,16 @@
       "av": "https://2img.net/u/4912/51/23/43/avatars/112-84.jpg"
     },
     {
+      "nick": "Jazzie",
+      "szacunek": 23,
+      "gb": 78,
+      "av": "https://i.pinimg.com/736x/8c/0c/ed/8c0ced3b0b85905916bf53e85b710e02.jpg"
+    },
+    {
       "nick": "Wol†Miki",
       "szacunek": 17,
       "gb": 96,
       "av": "https://2img.net/u/4912/51/23/43/avatars/1246-12.jpg"
-    },
-    {
-      "nick": "Jazzie",
-      "szacunek": 21,
-      "gb": 75,
-      "av": "https://i.pinimg.com/736x/8c/0c/ed/8c0ced3b0b85905916bf53e85b710e02.jpg"
     },
     {
       "nick": "m4tiox",
@@ -58,7 +58,7 @@
     {
       "nick": "nuclearghost_exe",
       "szacunek": 17,
-      "gb": 83,
+      "gb": 85,
       "av": "https://2img.net/u/4912/51/23/43/avatars/187-34.jpg"
     }
   ]

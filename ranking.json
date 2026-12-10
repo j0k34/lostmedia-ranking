@@ -1,10 +1,10 @@
 {
-  "aktualizacja": "2026-12-10T20:25:15.138Z",
+  "aktualizacja": "2026-12-10T21:24:36.023Z",
   "top": [
     {
       "nick": "Admin",
-      "szacunek": 81,
-      "gb": 144,
+      "szacunek": 91,
+      "gb": 154,
       "av": "https://2img.net/u/4912/51/23/43/avatars/1-13.jpg"
     },
     {
@@ -26,22 +26,28 @@
       "av": "https://2img.net/u/4912/51/23/43/avatars/10-15.jpg"
     },
     {
+      "nick": "Jazzie",
+      "szacunek": 31,
+      "gb": 98,
+      "av": "https://i.pinimg.com/736x/8c/0c/ed/8c0ced3b0b85905916bf53e85b710e02.jpg"
+    },
+    {
+      "nick": "m4tiox",
+      "szacunek": 34,
+      "gb": 77,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/247-72.jpg"
+    },
+    {
       "nick": "najarana:33",
       "szacunek": 25,
       "gb": 115,
       "av": "https://2img.net/u/4912/51/23/43/avatars/50-57.jpg"
     },
     {
-      "nick": "Jazzie",
-      "szacunek": 29,
-      "gb": 93,
-      "av": "https://i.pinimg.com/736x/8c/0c/ed/8c0ced3b0b85905916bf53e85b710e02.jpg"
-    },
-    {
-      "nick": "m4tiox",
-      "szacunek": 32,
-      "gb": 75,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/247-72.jpg"
+      "nick": "yvxiiu",
+      "szacunek": 28,
+      "gb": 78,
+      "av": "https://2img.net/u/4912/51/23/43/avatars/912-69.jpg"
     },
     {
       "nick": "vrobeel",
@@ -54,12 +60,6 @@
       "szacunek": 23,
       "gb": 99,
       "av": "https://2img.net/u/4912/51/23/43/avatars/187-34.jpg"
-    },
-    {
-      "nick": "yvxiiu",
-      "szacunek": 26,
-      "gb": 76,
-      "av": "https://2img.net/u/4912/51/23/43/avatars/912-69.jpg"
     }
   ]
 }
